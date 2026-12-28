@@ -1,0 +1,9 @@
+{
+  "name": "animalese",
+  "version": "6.7.0",
+  "type": "module",
+  "exports": "./src/index.js",
+  "scripts": {
+    "start": "python3 -m http.server 8000"
+  }
+}

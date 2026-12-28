@@ -1,0 +1,7 @@
+[submodule "external/siphon"]
+	path = external/siphon
+	url = https://github.com/Linifadomra/Siphon
+[submodule "external/township"]
+	path = external/township
+	url = https://github.com/Linifadomra/Township
+	branch = develop-monsoon
